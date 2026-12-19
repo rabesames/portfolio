@@ -28,6 +28,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html og.png Rommel_Abesames_CV.pdf _site/
+          cp -r fonts _site/
           if [ -f CNAME ]; then cp CNAME _site/; fi
 
       - uses: actions/configure-pages@v5
